@@ -1,0 +1,175 @@
+.mobility-program-container {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background: #f7fafc;
+  color: #152848;
+}
+
+.mobility-program-container * {
+  box-sizing: border-box;
+}
+
+.mobility-hero {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 5%;
+  background: linear-gradient(160deg, #0d1b2a, #152848, #1b5fa0);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.mobility-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 30% 70%, rgba(46, 139, 192, 0.2), transparent 60%),
+    radial-gradient(circle at 70% 30%, rgba(201, 162, 39, 0.15), transparent 50%);
+}
+
+.mobility-hero-content {
+  position: relative;
+  max-width: 800px;
+}
+
+.mobility-hero h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0;
+}
+
+.mobility-hero span {
+  color: #c9a227;
+}
+
+.mobility-hero p {
+  margin-top: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.mobility-section {
+  padding: 5rem 5%;
+}
+
+.mobility-section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.mobility-section-title h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.mobility-accent {
+  width: 60px;
+  height: 4px;
+  background: #c9a227;
+  margin: 10px auto;
+}
+
+.mobility-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.mobility-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: 0.3s;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.mobility-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.mobility-card h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.mobility-card ul {
+  padding-left: 1.5rem;
+  color: #6b7c93;
+  margin: 0;
+}
+
+.mobility-card li {
+  margin-bottom: 0.5rem;
+}
+
+.mobility-cta {
+  text-align: center;
+  margin-top: 3rem;
+}
+
+.mobility-btn {
+  background: linear-gradient(135deg, #c9a227, #d4a917);
+  color: white;
+  padding: 1rem 2.5rem;
+  border-radius: 10px;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.2s;
+}
+
+.mobility-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(201, 162, 39, 0.4);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  .mobility-section {
+    padding: 4.5rem 5%;
+  }
+
+  .mobility-hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .mobility-section-title h2 {
+    font-size: 1.9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .mobility-hero {
+    padding: 6.5rem 5% 4rem;
+  }
+
+  .mobility-hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .mobility-hero p {
+    font-size: 1rem;
+  }
+
+  .mobility-section-title h2 {
+    font-size: 1.7rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .mobility-section {
+    padding: 3rem 5%;
+  }
+
+  .mobility-hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .mobility-card {
+    padding: 1.5rem;
+  }
+}

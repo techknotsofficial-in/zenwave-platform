@@ -1,0 +1,48 @@
+.marquee-wrapper {
+    width: 100%;
+    padding: 1.5rem 0;
+    /* Box-shadow room */
+    overflow: hidden;
+    /* Hide the native scrollbar completely */
+}
+
+.marquee-scroll-container {
+    display: flex;
+    overflow-x: auto;
+    gap: 0;
+    width: 100%;
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE */
+    scroll-behavior: auto;
+    /* Ensure immediate snapping for infinite loop */
+}
+
+.marquee-scroll-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+.marquee-content {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 2rem;
+    flex-shrink: 0;
+    margin: 0 auto;
+    /* Ensure centering naturally if possible */
+}
+
+.marquee-content>* {
+    flex: 0 0 var(--item-width, 300px);
+    width: var(--item-width, 300px);
+    max-width: 85vw;
+    white-space: normal;
+    user-select: none;
+    /* Important for dragging cleanly */
+}
+
+/* Prevent image dragging so it doesn't break pointer events */
+.marquee-content img {
+    pointer-events: none;
+}
