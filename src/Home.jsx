@@ -3,7 +3,6 @@ import emailjs from '@emailjs/browser';
 import { Link } from 'react-router-dom';
 import './Home.css';
 import MarqueeSlider from './MarqueeSlider';
-import MobilityEvents from './MobilityEvents';
 
 const Home = () => {
     // Global Navigation handled by App.jsx
@@ -152,7 +151,6 @@ const Home = () => {
                     </div>
                 </MarqueeSlider>
 
-                <MobilityEvents />
             </section>
 
             {/* EXPERIENCE */}
